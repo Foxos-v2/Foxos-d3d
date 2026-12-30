@@ -11,6 +11,8 @@ Upstream: https://learn.microsoft.com/windows/win32/direct3d/
 
 这些是预编译输出包，不含源码、补丁或构建脚本。上传后以 Release 资产保存，不进入 Git 文件树。
 
+目标环境：**FoxOS glibc 版**（不是 bionic）。
+
 ### D3D 包
 
 | 文件 | 版本 | 大小（字节） | SHA-256 |
