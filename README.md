@@ -33,28 +33,22 @@ Upstream: https://learn.microsoft.com/windows/win32/direct3d/
 
 ## 包结构
 
-以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。
+以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。表格中的 `<br>` 表示换行。
 
 ### D3D
 
 | 适用版本 | 目录与文件 |
 | --- | --- |
-| 2.13, 3.21 | 根目录: `syswow64`  
-`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `libwine.dll`, `wined3d.dll` |
-| 4.13 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll`  
-`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll` |
-| 2.0.5, 3.0.5 | 根目录: `syswow64`  
-`syswow64`: `d3d10.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `libwine.dll`, `wined3d.dll` |
-| 4.18 | 根目录: `syswow64`  
-`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll` |
+| 2.13, 3.21 | `syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `libwine.dll`, `wined3d.dll` |
+| 4.13 | `system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll`<br>`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll` |
+| 2.0.5, 3.0.5 | `syswow64`: `d3d10.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `libwine.dll`, `wined3d.dll` |
+| 4.18 | `syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll` |
 
 ### D7VK
 
 | 适用版本 | 目录与文件 |
 | --- | --- |
-| 1.12, 2.2, 2.5 | 根目录: `syswow64`  
-`syswow64`: `ddraw.dll` |
+| 1.12, 2.2, 2.5 | `syswow64`: `ddraw.dll` |
 
 ## 上游与后续更新
 
